@@ -1,0 +1,33 @@
+# Out-of-tree builds and packages
+/build*/
+/cmake-build-*/
+/dist/
+/stage/
+/lvglgame
+/compile_commands.json
+/CMakeUserPresets.json
+*.log
+*.ppm
+
+# Local configuration and board integration
+/local/
+*.local.ini
+*.local.cmake
+.env
+.env.*
+
+# User games, saves and generated test cartridges
+/roms/*
+/saves/*
+!/roms/.keep
+!/saves/.keep
+*.[gG][bB]
+*.[gG][bB][cC]
+*.sav
+*.rtc
+*.state
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store

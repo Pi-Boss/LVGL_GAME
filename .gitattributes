@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+*.png binary
+*.gz binary
+third_party/** linguist-vendored
+assets/fonts/han.inc linguist-generated
